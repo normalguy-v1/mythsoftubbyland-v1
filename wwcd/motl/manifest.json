@@ -1,0 +1,1931 @@
+{
+  "name": "Myths of Tubbyland",
+  "id": "motl",
+  "version": "1.0.0",
+  "build": 11,
+  "description": "A Psych Engine 0.7.3 mod running inside Roblox through an executor.",
+  "source": {
+    "repository": "https://github.com/normalguy-v1/mythsoftubbyland-v1",
+    "branch": "main",
+    "path": "wwcd/motl",
+    "raw": "https://raw.githubusercontent.com/normalguy-v1/mythsoftubbyland-v1/main/wwcd/motl/"
+  },
+  "install": {
+    "directory": "wwcd/motl/",
+    "launcher": "launcher.lua",
+    "engine": "engine.lua"
+  },
+  "requires": {
+    "functions": [
+      "readfile",
+      "getcustomasset",
+      "loadstring",
+      "setfenv"
+    ],
+    "optional": [
+      "isfile",
+      "listfiles",
+      "writefile",
+      "makefolder",
+      "isfolder",
+      "gethui"
+    ]
+  },
+  "songs": [
+    {
+      "id": "morning-patrol",
+      "title": "Morning Patrol",
+      "difficulties": [
+        "hard"
+      ],
+      "audio": [
+        "songs/morning-patrol/Inst.ogg"
+      ]
+    },
+    {
+      "id": "nocturnal-protocol",
+      "title": "Nocturnal Protocol",
+      "difficulties": [
+        "hard"
+      ],
+      "audio": [
+        "songs/nocturnal-protocol/Inst.ogg"
+      ]
+    },
+    {
+      "id": "the-lions-mouth",
+      "title": "The Lion's Mouth",
+      "difficulties": [
+        "hard"
+      ],
+      "audio": [
+        "songs/the-lions-mouth/Inst.ogg"
+      ]
+    },
+    {
+      "id": "twistedtoescanon",
+      "title": "Twisted Toes (Canon)",
+      "difficulties": [],
+      "audio": [
+        "songs/twistedtoescanon/Inst.ogg",
+        "songs/twistedtoescanon/Voices.ogg"
+      ]
+    }
+  ],
+  "totalFiles": 463,
+  "totalBytes": 63897985,
+  "files": [
+    {
+      "path": "engine.lua",
+      "size": 95477
+    },
+    {
+      "path": "launcher.lua",
+      "size": 17990
+    },
+    {
+      "path": "characters/angus_canon.json",
+      "size": 1031
+    },
+    {
+      "path": "characters/anuscanon.json",
+      "size": 1012
+    },
+    {
+      "path": "characters/cancarl.json",
+      "size": 1019
+    },
+    {
+      "path": "characters/dad.json",
+      "size": 1584
+    },
+    {
+      "path": "characters/darksilhouetteangus.json",
+      "size": 1019
+    },
+    {
+      "path": "characters/dipsy.json",
+      "size": 1551
+    },
+    {
+      "path": "characters/dipsydance.json",
+      "size": 682
+    },
+    {
+      "path": "characters/dipsygm.json",
+      "size": 1857
+    },
+    {
+      "path": "characters/dipsyjump.json",
+      "size": 565
+    },
+    {
+      "path": "characters/dipsys2dance.json",
+      "size": 555
+    },
+    {
+      "path": "characters/gameovercumbia.json",
+      "size": 1172
+    },
+    {
+      "path": "characters/gameoverlion.json",
+      "size": 729
+    },
+    {
+      "path": "characters/gameoverpatrol.json",
+      "size": 1176
+    },
+    {
+      "path": "characters/gbt.json",
+      "size": 547
+    },
+    {
+      "path": "characters/goodending1.json",
+      "size": 913
+    },
+    {
+      "path": "characters/goodending2.json",
+      "size": 913
+    },
+    {
+      "path": "characters/guardian.json",
+      "size": 1026
+    },
+    {
+      "path": "characters/guardianbd.json",
+      "size": 1623
+    },
+    {
+      "path": "characters/guardiands.json",
+      "size": 1050
+    },
+    {
+      "path": "characters/guardianfinalfront.json",
+      "size": 923
+    },
+    {
+      "path": "characters/guardianfront.json",
+      "size": 915
+    },
+    {
+      "path": "characters/guardiangm.json",
+      "size": 1867
+    },
+    {
+      "path": "characters/guardianhouse.json",
+      "size": 931
+    },
+    {
+      "path": "characters/guardianmiddle.json",
+      "size": 919
+    },
+    {
+      "path": "characters/guardianmiss1.json",
+      "size": 907
+    },
+    {
+      "path": "characters/guardianmiss2.json",
+      "size": 907
+    },
+    {
+      "path": "characters/guardianpunch.json",
+      "size": 913
+    },
+    {
+      "path": "characters/guardianrun.json",
+      "size": 431
+    },
+    {
+      "path": "characters/guardians2.json",
+      "size": 925
+    },
+    {
+      "path": "characters/guardians2back.json",
+      "size": 1046
+    },
+    {
+      "path": "characters/guardians2dance.json",
+      "size": 929
+    },
+    {
+      "path": "characters/guardians2run.json",
+      "size": 446
+    },
+    {
+      "path": "characters/guardianwalk.json",
+      "size": 569
+    },
+    {
+      "path": "characters/guardianwalks2.json",
+      "size": 583
+    },
+    {
+      "path": "characters/laalaas2dance.json",
+      "size": 919
+    },
+    {
+      "path": "characters/pos2dance.json",
+      "size": 910
+    },
+    {
+      "path": "characters/robnuggetog.json",
+      "size": 1014
+    },
+    {
+      "path": "characters/scarylion.json",
+      "size": 919
+    },
+    {
+      "path": "characters/silhouettenugget.json",
+      "size": 1020
+    },
+    {
+      "path": "characters/tank.json",
+      "size": 1033
+    },
+    {
+      "path": "characters/tankdance.json",
+      "size": 556
+    },
+    {
+      "path": "characters/tankhouse.json",
+      "size": 925
+    },
+    {
+      "path": "characters/tinky_run.json",
+      "size": 907
+    },
+    {
+      "path": "characters/tinkyb.json",
+      "size": 907
+    },
+    {
+      "path": "characters/tinkybd.json",
+      "size": 908
+    },
+    {
+      "path": "characters/tinkydance.json",
+      "size": 536
+    },
+    {
+      "path": "characters/tinkyfinal.json",
+      "size": 1423
+    },
+    {
+      "path": "characters/tinkyfront.json",
+      "size": 1157
+    },
+    {
+      "path": "characters/tinkyicfy.json",
+      "size": 538
+    },
+    {
+      "path": "characters/tinkyrun.json",
+      "size": 904
+    },
+    {
+      "path": "characters/tinkys2.json",
+      "size": 916
+    },
+    {
+      "path": "characters/tinkyturn.json",
+      "size": 543
+    },
+    {
+      "path": "characters/tinkywinky.json",
+      "size": 903
+    },
+    {
+      "path": "custom_events/BlackScreen.lua",
+      "size": 969
+    },
+    {
+      "path": "custom_events/Camera",
+      "size": 312
+    },
+    {
+      "path": "custom_events/CamSwing.lua",
+      "size": 541
+    },
+    {
+      "path": "custom_events/CharSwing.lua",
+      "size": 1088
+    },
+    {
+      "path": "custom_events/Cinematics.lua",
+      "size": 5282
+    },
+    {
+      "path": "custom_events/Cinematics2.lua",
+      "size": 3000
+    },
+    {
+      "path": "custom_events/dipsyAttack.lua",
+      "size": 10292
+    },
+    {
+      "path": "custom_events/Focus",
+      "size": 624
+    },
+    {
+      "path": "custom_events/Image",
+      "size": 911
+    },
+    {
+      "path": "custom_events/infryzoom.lua",
+      "size": 247
+    },
+    {
+      "path": "custom_events/IntenseScreamers.lua",
+      "size": 963
+    },
+    {
+      "path": "custom_events/lyrics.lua",
+      "size": 1505
+    },
+    {
+      "path": "custom_events/Middlescroll.lua",
+      "size": 2183
+    },
+    {
+      "path": "custom_events/playVideo.lua",
+      "size": 506
+    },
+    {
+      "path": "custom_events/PlayVideoBG.lua",
+      "size": 3066
+    },
+    {
+      "path": "custom_events/PopUp.lua",
+      "size": 737
+    },
+    {
+      "path": "custom_events/redflash.lua",
+      "size": 645
+    },
+    {
+      "path": "custom_events/Screamers.lua",
+      "size": 1000
+    },
+    {
+      "path": "custom_events/ScreamersS2.lua",
+      "size": 972
+    },
+    {
+      "path": "custom_events/TankScreamer.lua",
+      "size": 976
+    },
+    {
+      "path": "custom_events/Tinky.lua",
+      "size": 694
+    },
+    {
+      "path": "custom_events/TinkyScreamer.lua",
+      "size": 1034
+    },
+    {
+      "path": "custom_events/whiteflash.lua",
+      "size": 670
+    },
+    {
+      "path": "custom_notetypes/CustardNote.lua",
+      "size": 4454
+    },
+    {
+      "path": "custom_notetypes/CustardNoteS2.lua",
+      "size": 1959
+    },
+    {
+      "path": "data/morning-patrol/icons.lua",
+      "size": 797
+    },
+    {
+      "path": "data/morning-patrol/letterbox.lua",
+      "size": 1156
+    },
+    {
+      "path": "data/morning-patrol/morning-patrol-hard.json",
+      "size": 74223
+    },
+    {
+      "path": "data/morning-patrol/notes.lua",
+      "size": 292
+    },
+    {
+      "path": "data/morning-patrol/videos.lua",
+      "size": 1913
+    },
+    {
+      "path": "data/nocturnal-protocol/icons.lua",
+      "size": 394
+    },
+    {
+      "path": "data/nocturnal-protocol/letterbox.lua",
+      "size": 1156
+    },
+    {
+      "path": "data/nocturnal-protocol/nocturnal-protocol-hard.json",
+      "size": 66553
+    },
+    {
+      "path": "data/the-lions-mouth/dipsydance.lua",
+      "size": 826
+    },
+    {
+      "path": "data/the-lions-mouth/healtbar.lua",
+      "size": 753
+    },
+    {
+      "path": "data/the-lions-mouth/letterbox.lua",
+      "size": 1156
+    },
+    {
+      "path": "data/the-lions-mouth/the-lions-mouth-hard.json",
+      "size": 52777
+    },
+    {
+      "path": "data/the-lions-mouth/videos.lua",
+      "size": 3412
+    },
+    {
+      "path": "data/twistedtoescanon/changeStage.lua",
+      "size": 2573
+    },
+    {
+      "path": "data/twistedtoescanon/events.json",
+      "size": 2925
+    },
+    {
+      "path": "data/twistedtoescanon/Nighttime.lua",
+      "size": 166
+    },
+    {
+      "path": "data/twistedtoescanon/rain.lua",
+      "size": 480
+    },
+    {
+      "path": "data/twistedtoescanon/script.lua",
+      "size": 374
+    },
+    {
+      "path": "data/twistedtoescanon/showsongscript!!!.lua",
+      "size": 1274
+    },
+    {
+      "path": "data/twistedtoescanon/Twiddlefinger",
+      "size": 2041
+    },
+    {
+      "path": "data/twistedtoescanon/twistedtoescanon.json",
+      "size": 40105
+    },
+    {
+      "path": "images/bad.png",
+      "size": 3334
+    },
+    {
+      "path": "images/barwhiteohio.png",
+      "size": 497
+    },
+    {
+      "path": "images/battery.png",
+      "size": 6222
+    },
+    {
+      "path": "images/battery.xml",
+      "size": 965
+    },
+    {
+      "path": "images/blackbars.png",
+      "size": 22553
+    },
+    {
+      "path": "images/blackbarsphase1.png",
+      "size": 19940
+    },
+    {
+      "path": "images/canon_bg.png",
+      "size": 626948
+    },
+    {
+      "path": "images/canon_bg2.png",
+      "size": 4209660
+    },
+    {
+      "path": "images/characters/angus_canon.png",
+      "size": 2765296
+    },
+    {
+      "path": "images/characters/angus_canon.xml",
+      "size": 7809
+    },
+    {
+      "path": "images/characters/cancarl.png",
+      "size": 3224746
+    },
+    {
+      "path": "images/characters/cancarl.xml",
+      "size": 3662
+    },
+    {
+      "path": "images/characters/darksilhangus.png",
+      "size": 127498
+    },
+    {
+      "path": "images/characters/darksilhangus.xml",
+      "size": 1904
+    },
+    {
+      "path": "images/characters/gameovercumbia.png",
+      "size": 216187
+    },
+    {
+      "path": "images/characters/gameovercumbia.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/gameovercumbia.txt",
+      "size": 51960
+    },
+    {
+      "path": "images/characters/goodending1.png",
+      "size": 66261
+    },
+    {
+      "path": "images/characters/goodending1.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/goodending1.txt",
+      "size": 7829
+    },
+    {
+      "path": "images/characters/goodending2.png",
+      "size": 44707
+    },
+    {
+      "path": "images/characters/goodending2.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/goodending2.txt",
+      "size": 7977
+    },
+    {
+      "path": "images/characters/guardian.png",
+      "size": 124825
+    },
+    {
+      "path": "images/characters/guardian.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/guardian.txt",
+      "size": 10342
+    },
+    {
+      "path": "images/characters/guardianbd.png",
+      "size": 126597
+    },
+    {
+      "path": "images/characters/guardianbd.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/guardianbd.txt",
+      "size": 8344
+    },
+    {
+      "path": "images/characters/guardianfinalfront.png",
+      "size": 161825
+    },
+    {
+      "path": "images/characters/guardianfinalfront.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/guardianfinalfront.txt",
+      "size": 8373
+    },
+    {
+      "path": "images/characters/guardianfront.png",
+      "size": 98722
+    },
+    {
+      "path": "images/characters/guardianfront.txt",
+      "size": 8332
+    },
+    {
+      "path": "images/characters/guardianmiss1.png",
+      "size": 67069
+    },
+    {
+      "path": "images/characters/guardianmiss1.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/guardianmiss1.txt",
+      "size": 6634
+    },
+    {
+      "path": "images/characters/guardianmiss2.png",
+      "size": 97650
+    },
+    {
+      "path": "images/characters/guardianmiss2.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/guardianmiss2.txt",
+      "size": 11601
+    },
+    {
+      "path": "images/characters/guardianpunch.png",
+      "size": 116324
+    },
+    {
+      "path": "images/characters/guardianpunch.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/guardianpunch.txt",
+      "size": 18257
+    },
+    {
+      "path": "images/characters/guardianrun.png",
+      "size": 137919
+    },
+    {
+      "path": "images/characters/guardianrun.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/guardianrun.txt",
+      "size": 3255
+    },
+    {
+      "path": "images/characters/guardiantinky.png",
+      "size": 103598
+    },
+    {
+      "path": "images/characters/guardiantinky.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/guardiantinky.txt",
+      "size": 2802
+    },
+    {
+      "path": "images/characters/guardianwalk.png",
+      "size": 102009
+    },
+    {
+      "path": "images/characters/guardianwalk.txt",
+      "size": 4365
+    },
+    {
+      "path": "images/characters/morningpatrol/dipsy_dance.png",
+      "size": 122132
+    },
+    {
+      "path": "images/characters/morningpatrol/dipsy_dance.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/morningpatrol/dipsy_dance.txt",
+      "size": 2099
+    },
+    {
+      "path": "images/characters/morningpatrol/gameover.png",
+      "size": 330985
+    },
+    {
+      "path": "images/characters/morningpatrol/gameover.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/morningpatrol/gameover.txt",
+      "size": 31401
+    },
+    {
+      "path": "images/characters/morningpatrol/guardian.png",
+      "size": 113046
+    },
+    {
+      "path": "images/characters/morningpatrol/guardian.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/morningpatrol/guardian.txt",
+      "size": 5592
+    },
+    {
+      "path": "images/characters/morningpatrol/guardian_back.png",
+      "size": 107535
+    },
+    {
+      "path": "images/characters/morningpatrol/guardian_back.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/morningpatrol/guardian_back.txt",
+      "size": 7562
+    },
+    {
+      "path": "images/characters/morningpatrol/guardian_dance.png",
+      "size": 172905
+    },
+    {
+      "path": "images/characters/morningpatrol/guardian_dance.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/morningpatrol/guardian_dance.txt",
+      "size": 5730
+    },
+    {
+      "path": "images/characters/morningpatrol/guardian_house.png",
+      "size": 104613
+    },
+    {
+      "path": "images/characters/morningpatrol/guardian_house.txt",
+      "size": 6096
+    },
+    {
+      "path": "images/characters/morningpatrol/guardian_run.png",
+      "size": 139733
+    },
+    {
+      "path": "images/characters/morningpatrol/guardian_run.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/morningpatrol/guardian_run.txt",
+      "size": 1690
+    },
+    {
+      "path": "images/characters/morningpatrol/guardians2walk.png",
+      "size": 47956
+    },
+    {
+      "path": "images/characters/morningpatrol/guardians2walk.txt",
+      "size": 4270
+    },
+    {
+      "path": "images/characters/morningpatrol/laalaa_dance.png",
+      "size": 100546
+    },
+    {
+      "path": "images/characters/morningpatrol/laalaa_dance.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/morningpatrol/laalaa_dance.txt",
+      "size": 3194
+    },
+    {
+      "path": "images/characters/morningpatrol/po_dance.png",
+      "size": 95101
+    },
+    {
+      "path": "images/characters/morningpatrol/po_dance.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/morningpatrol/po_dance.txt",
+      "size": 3448
+    },
+    {
+      "path": "images/characters/morningpatrol/tank.png",
+      "size": 137502
+    },
+    {
+      "path": "images/characters/morningpatrol/tank.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/morningpatrol/tank.txt",
+      "size": 7825
+    },
+    {
+      "path": "images/characters/morningpatrol/tank_dance.png",
+      "size": 177109
+    },
+    {
+      "path": "images/characters/morningpatrol/tank_dance.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/morningpatrol/tank_dance.txt",
+      "size": 4383
+    },
+    {
+      "path": "images/characters/morningpatrol/tank_house.png",
+      "size": 142168
+    },
+    {
+      "path": "images/characters/morningpatrol/tank_house.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/morningpatrol/tank_house.txt",
+      "size": 5750
+    },
+    {
+      "path": "images/characters/morningpatrol/tank_run.png",
+      "size": 103769
+    },
+    {
+      "path": "images/characters/morningpatrol/tank_run.txt",
+      "size": 1815
+    },
+    {
+      "path": "images/characters/morningpatrol/tankscream.png",
+      "size": 112951
+    },
+    {
+      "path": "images/characters/morningpatrol/tankscream.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/morningpatrol/tankscream.txt",
+      "size": 4583
+    },
+    {
+      "path": "images/characters/morningpatrol/tinky.png",
+      "size": 18525
+    },
+    {
+      "path": "images/characters/morningpatrol/tinky.txt",
+      "size": 5687
+    },
+    {
+      "path": "images/characters/nugay.png",
+      "size": 609116
+    },
+    {
+      "path": "images/characters/nugay.xml",
+      "size": 3926
+    },
+    {
+      "path": "images/characters/robnuggetcn.png",
+      "size": 533818
+    },
+    {
+      "path": "images/characters/robnuggetcn.xml",
+      "size": 2305
+    },
+    {
+      "path": "images/characters/robnuggetcn_normal.png",
+      "size": 534158
+    },
+    {
+      "path": "images/characters/robnuggetcn_normal.xml",
+      "size": 2312
+    },
+    {
+      "path": "images/characters/silhouettenugget.png",
+      "size": 153156
+    },
+    {
+      "path": "images/characters/silhouettenugget.xml",
+      "size": 2310
+    },
+    {
+      "path": "images/characters/thelionsmouth/dipsy.png",
+      "size": 265239
+    },
+    {
+      "path": "images/characters/thelionsmouth/dipsy.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/thelionsmouth/dipsy.txt",
+      "size": 25355
+    },
+    {
+      "path": "images/characters/thelionsmouth/dipsydancing.png",
+      "size": 150818
+    },
+    {
+      "path": "images/characters/thelionsmouth/dipsydancing.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/thelionsmouth/dipsydancing.txt",
+      "size": 22074
+    },
+    {
+      "path": "images/characters/thelionsmouth/dipsygm.png",
+      "size": 96737
+    },
+    {
+      "path": "images/characters/thelionsmouth/dipsygm.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/thelionsmouth/dipsygm.txt",
+      "size": 9217
+    },
+    {
+      "path": "images/characters/thelionsmouth/fight1.png",
+      "size": 84565
+    },
+    {
+      "path": "images/characters/thelionsmouth/fight1.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/thelionsmouth/fight1.txt",
+      "size": 8108
+    },
+    {
+      "path": "images/characters/thelionsmouth/fight2.png",
+      "size": 69995
+    },
+    {
+      "path": "images/characters/thelionsmouth/fight2.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/thelionsmouth/fight2.txt",
+      "size": 8108
+    },
+    {
+      "path": "images/characters/thelionsmouth/gameoverlion.png",
+      "size": 90336
+    },
+    {
+      "path": "images/characters/thelionsmouth/gameoverlion.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/thelionsmouth/gameoverlion.txt",
+      "size": 19439
+    },
+    {
+      "path": "images/characters/thelionsmouth/guardiands.png",
+      "size": 54984
+    },
+    {
+      "path": "images/characters/thelionsmouth/guardiands.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/thelionsmouth/guardiands.txt",
+      "size": 9806
+    },
+    {
+      "path": "images/characters/thelionsmouth/guardiangm.png",
+      "size": 102336
+    },
+    {
+      "path": "images/characters/thelionsmouth/guardiangm.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/thelionsmouth/guardiangm.txt",
+      "size": 9202
+    },
+    {
+      "path": "images/characters/thelionsmouth/scarylion.png",
+      "size": 106387
+    },
+    {
+      "path": "images/characters/thelionsmouth/scarylion.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/thelionsmouth/scarylion.txt",
+      "size": 10432
+    },
+    {
+      "path": "images/characters/ticfy.png",
+      "size": 107289
+    },
+    {
+      "path": "images/characters/ticfy.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/ticfy.txt",
+      "size": 2941
+    },
+    {
+      "path": "images/characters/tinky.png",
+      "size": 124373
+    },
+    {
+      "path": "images/characters/tinky.src",
+      "size": 9
+    },
+    {
+      "path": "images/characters/tinky.txt",
+      "size": 6192
+    },
+    {
+      "path": "images/characters/tinkyb.png",
+      "size": 129784
+    },
+    {
+      "path": "images/characters/tinkyb.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/tinkyb.txt",
+      "size": 6488
+    },
+    {
+      "path": "images/characters/tinkybd.png",
+      "size": 118950
+    },
+    {
+      "path": "images/characters/tinkybd.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/tinkybd.txt",
+      "size": 6107
+    },
+    {
+      "path": "images/characters/tinkyd.png",
+      "size": 210374
+    },
+    {
+      "path": "images/characters/tinkyd.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/tinkyd.txt",
+      "size": 8407
+    },
+    {
+      "path": "images/characters/tinkyfinal.png",
+      "size": 224310
+    },
+    {
+      "path": "images/characters/tinkyfinal.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/tinkyfinal.txt",
+      "size": 6651
+    },
+    {
+      "path": "images/characters/tinkyrun.png",
+      "size": 100892
+    },
+    {
+      "path": "images/characters/tinkyrun.txt",
+      "size": 12156
+    },
+    {
+      "path": "images/characters/tinkyturn.png",
+      "size": 158270
+    },
+    {
+      "path": "images/characters/tinkyturn.src",
+      "size": 10
+    },
+    {
+      "path": "images/characters/tinkyturn.txt",
+      "size": 3695
+    },
+    {
+      "path": "images/characters/uranus.png",
+      "size": 366724
+    },
+    {
+      "path": "images/characters/uranus.xml",
+      "size": 1895
+    },
+    {
+      "path": "images/combo.png",
+      "size": 9100
+    },
+    {
+      "path": "images/coso.png",
+      "size": 576
+    },
+    {
+      "path": "images/credits/fn.png",
+      "size": 46155
+    },
+    {
+      "path": "images/custard.png",
+      "size": 144069
+    },
+    {
+      "path": "images/custard.txt",
+      "size": 6379
+    },
+    {
+      "path": "images/dayforest/bad_ending1.png",
+      "size": 43608
+    },
+    {
+      "path": "images/dayforest/bad_ending2.png",
+      "size": 39667
+    },
+    {
+      "path": "images/dayforest/collect.png",
+      "size": 90264
+    },
+    {
+      "path": "images/dayforest/custard.png",
+      "size": 51034
+    },
+    {
+      "path": "images/dayforest/forest1.1.png",
+      "size": 137029
+    },
+    {
+      "path": "images/dayforest/forest1.5.png",
+      "size": 154554
+    },
+    {
+      "path": "images/dayforest/forest2.1.png",
+      "size": 157343
+    },
+    {
+      "path": "images/dayforest/forest3.1.png",
+      "size": 56685
+    },
+    {
+      "path": "images/dayforest/forest4.1.png",
+      "size": 68015
+    },
+    {
+      "path": "images/dayforest/forest5.1.png",
+      "size": 48741
+    },
+    {
+      "path": "images/dayforest/text.png",
+      "size": 12197
+    },
+    {
+      "path": "images/dome/bg.png",
+      "size": 160040
+    },
+    {
+      "path": "images/dome/bg2.png",
+      "size": 269759
+    },
+    {
+      "path": "images/dropimages/image1.png",
+      "size": 38542
+    },
+    {
+      "path": "images/dropimages/image2.png",
+      "size": 110230
+    },
+    {
+      "path": "images/dropimages/image3.png",
+      "size": 12369
+    },
+    {
+      "path": "images/dropimages/image4.png",
+      "size": 36437
+    },
+    {
+      "path": "images/dropimages/image5.png",
+      "size": 49463
+    },
+    {
+      "path": "images/dropimages/tank1.png",
+      "size": 109937
+    },
+    {
+      "path": "images/dropimages/tank2.png",
+      "size": 28781
+    },
+    {
+      "path": "images/dropimages/tank3.png",
+      "size": 46628
+    },
+    {
+      "path": "images/dropimages/tank4.png",
+      "size": 133627
+    },
+    {
+      "path": "images/dropimages/tank5.png",
+      "size": 81414
+    },
+    {
+      "path": "images/dropimages/tank6.png",
+      "size": 122984
+    },
+    {
+      "path": "images/fogg.png",
+      "size": 421225
+    },
+    {
+      "path": "images/gfdancetitle.json",
+      "size": 324
+    },
+    {
+      "path": "images/good.png",
+      "size": 3884
+    },
+    {
+      "path": "images/helo.png",
+      "size": 70678
+    },
+    {
+      "path": "images/help.png",
+      "size": 205021
+    },
+    {
+      "path": "images/hitbox.png",
+      "size": 346805
+    },
+    {
+      "path": "images/hitbox_hint.png",
+      "size": 75016
+    },
+    {
+      "path": "images/hpbar.png",
+      "size": 2252
+    },
+    {
+      "path": "images/icons/icon-angus.png",
+      "size": 22445
+    },
+    {
+      "path": "images/icons/icon-angusfuckyou.png",
+      "size": 17361
+    },
+    {
+      "path": "images/icons/icon-dipsy.png",
+      "size": 38184
+    },
+    {
+      "path": "images/icons/icon-dipsys2.png",
+      "size": 16491
+    },
+    {
+      "path": "images/icons/icon-face.png",
+      "size": 3549
+    },
+    {
+      "path": "images/icons/icon-guardian.png",
+      "size": 18340
+    },
+    {
+      "path": "images/icons/icon-guardianglow.png",
+      "size": 31323
+    },
+    {
+      "path": "images/icons/icon-laalaa.png",
+      "size": 18557
+    },
+    {
+      "path": "images/icons/icon-nugget.png",
+      "size": 20673
+    },
+    {
+      "path": "images/icons/icon-po.png",
+      "size": 14740
+    },
+    {
+      "path": "images/icons/icon-tinky.png",
+      "size": 30257
+    },
+    {
+      "path": "images/icons/icon-tinkys2.png",
+      "size": 9855
+    },
+    {
+      "path": "images/icons/icon-tinkytank.png",
+      "size": 24714
+    },
+    {
+      "path": "images/lionsmouth/0000.png",
+      "size": 31568
+    },
+    {
+      "path": "images/lionsmouth/0001.png",
+      "size": 54884
+    },
+    {
+      "path": "images/lionsmouth/0002.png",
+      "size": 90673
+    },
+    {
+      "path": "images/lionsmouth/arrowdown0.png",
+      "size": 8717
+    },
+    {
+      "path": "images/lionsmouth/arrowleft0.png",
+      "size": 8717
+    },
+    {
+      "path": "images/lionsmouth/arrowright0.png",
+      "size": 8700
+    },
+    {
+      "path": "images/lionsmouth/arrowup0.png",
+      "size": 8796
+    },
+    {
+      "path": "images/lionsmouth/blue0.png",
+      "size": 11732
+    },
+    {
+      "path": "images/lionsmouth/dipsy_jump.png",
+      "size": 536963
+    },
+    {
+      "path": "images/lionsmouth/dipsy_jump.src",
+      "size": 10
+    },
+    {
+      "path": "images/lionsmouth/dipsy_jump.txt",
+      "size": 5242
+    },
+    {
+      "path": "images/lionsmouth/dipsyjumpa.png",
+      "size": 729587
+    },
+    {
+      "path": "images/lionsmouth/dipsyjumpa.src",
+      "size": 10
+    },
+    {
+      "path": "images/lionsmouth/dipsyjumpa.txt",
+      "size": 1974
+    },
+    {
+      "path": "images/lionsmouth/f1.png",
+      "size": 89060
+    },
+    {
+      "path": "images/lionsmouth/f2.png",
+      "size": 76852
+    },
+    {
+      "path": "images/lionsmouth/f3.png",
+      "size": 91079
+    },
+    {
+      "path": "images/lionsmouth/f4.png",
+      "size": 100923
+    },
+    {
+      "path": "images/lionsmouth/f5.png",
+      "size": 70968
+    },
+    {
+      "path": "images/lionsmouth/f6.png",
+      "size": 89634
+    },
+    {
+      "path": "images/lionsmouth/f7.png",
+      "size": 131011
+    },
+    {
+      "path": "images/lionsmouth/f8.png",
+      "size": 122820
+    },
+    {
+      "path": "images/lionsmouth/green0.png",
+      "size": 12567
+    },
+    {
+      "path": "images/lionsmouth/guardianblack.png",
+      "size": 192960
+    },
+    {
+      "path": "images/lionsmouth/guardianblack.src",
+      "size": 10
+    },
+    {
+      "path": "images/lionsmouth/guardianblack.txt",
+      "size": 6407
+    },
+    {
+      "path": "images/lionsmouth/i1.png",
+      "size": 50368
+    },
+    {
+      "path": "images/lionsmouth/i10.png",
+      "size": 57402
+    },
+    {
+      "path": "images/lionsmouth/i11.png",
+      "size": 47029
+    },
+    {
+      "path": "images/lionsmouth/i12.png",
+      "size": 75215
+    },
+    {
+      "path": "images/lionsmouth/i13.png",
+      "size": 146139
+    },
+    {
+      "path": "images/lionsmouth/i14.png",
+      "size": 22550
+    },
+    {
+      "path": "images/lionsmouth/i2.png",
+      "size": 144117
+    },
+    {
+      "path": "images/lionsmouth/i3.png",
+      "size": 72423
+    },
+    {
+      "path": "images/lionsmouth/i4.png",
+      "size": 61498
+    },
+    {
+      "path": "images/lionsmouth/i5.png",
+      "size": 69099
+    },
+    {
+      "path": "images/lionsmouth/i6.png",
+      "size": 76067
+    },
+    {
+      "path": "images/lionsmouth/i7.png",
+      "size": 67757
+    },
+    {
+      "path": "images/lionsmouth/i8.png",
+      "size": 40827
+    },
+    {
+      "path": "images/lionsmouth/i9.png",
+      "size": 58936
+    },
+    {
+      "path": "images/lionsmouth/letter3.png",
+      "size": 219626
+    },
+    {
+      "path": "images/lionsmouth/letter3.src",
+      "size": 10
+    },
+    {
+      "path": "images/lionsmouth/letter4.png",
+      "size": 199608
+    },
+    {
+      "path": "images/lionsmouth/letter4.src",
+      "size": 10
+    },
+    {
+      "path": "images/lionsmouth/purple0.png",
+      "size": 10002
+    },
+    {
+      "path": "images/lionsmouth/red0.png",
+      "size": 11830
+    },
+    {
+      "path": "images/menupause_artwork/morpatrol.png",
+      "size": 91646
+    },
+    {
+      "path": "images/menupause_artwork/nocpro.png",
+      "size": 47884
+    },
+    {
+      "path": "images/menupause_artwork/tlm.png",
+      "size": 64145
+    },
+    {
+      "path": "images/nightcn.png",
+      "size": 278118
+    },
+    {
+      "path": "images/NoteOG.png",
+      "size": 127000
+    },
+    {
+      "path": "images/NoteOG.xml",
+      "size": 8175
+    },
+    {
+      "path": "images/noteskins/note_assets.png",
+      "size": 32130
+    },
+    {
+      "path": "images/noteskins/note_assets.txt",
+      "size": 1293
+    },
+    {
+      "path": "images/num0.png",
+      "size": 1331
+    },
+    {
+      "path": "images/num1.png",
+      "size": 498
+    },
+    {
+      "path": "images/num2.png",
+      "size": 1205
+    },
+    {
+      "path": "images/num3.png",
+      "size": 1187
+    },
+    {
+      "path": "images/num4.png",
+      "size": 836
+    },
+    {
+      "path": "images/num5.png",
+      "size": 1153
+    },
+    {
+      "path": "images/num6.png",
+      "size": 1309
+    },
+    {
+      "path": "images/num7.png",
+      "size": 761
+    },
+    {
+      "path": "images/num8.png",
+      "size": 1287
+    },
+    {
+      "path": "images/num9.png",
+      "size": 1282
+    },
+    {
+      "path": "images/pop-ups/dipsy.png",
+      "size": 59356
+    },
+    {
+      "path": "images/pop-ups/laalaa.png",
+      "size": 60382
+    },
+    {
+      "path": "images/pop-ups/po.png",
+      "size": 32399
+    },
+    {
+      "path": "images/pop-ups/pop1.png",
+      "size": 20518
+    },
+    {
+      "path": "images/pop-ups/pop2.png",
+      "size": 47178
+    },
+    {
+      "path": "images/pop-ups/pop3.png",
+      "size": 50281
+    },
+    {
+      "path": "images/pop-ups/pop4.png",
+      "size": 77265
+    },
+    {
+      "path": "images/pop-ups/tinky.png",
+      "size": 88344
+    },
+    {
+      "path": "images/rain.png",
+      "size": 253156
+    },
+    {
+      "path": "images/rain.xml",
+      "size": 496
+    },
+    {
+      "path": "images/rain2.png",
+      "size": 214206
+    },
+    {
+      "path": "images/readme.txt",
+      "size": 220
+    },
+    {
+      "path": "images/rgb/NOTE_assets.png",
+      "size": 653659
+    },
+    {
+      "path": "images/rgb/NOTE_assets.xml",
+      "size": 4913
+    },
+    {
+      "path": "images/s2forest/bg.png",
+      "size": 126279
+    },
+    {
+      "path": "images/s2forest/bg05.png",
+      "size": 45344
+    },
+    {
+      "path": "images/s2forest/bg3.png",
+      "size": 88254
+    },
+    {
+      "path": "images/s2forest/bgdome.png",
+      "size": 97970
+    },
+    {
+      "path": "images/s2forest/domeoverlay.png",
+      "size": 70871
+    },
+    {
+      "path": "images/s2forest/domeoverlay2.png",
+      "size": 36783
+    },
+    {
+      "path": "images/s2forest/intro1.png",
+      "size": 129087
+    },
+    {
+      "path": "images/s2forest/intro1.src",
+      "size": 9
+    },
+    {
+      "path": "images/s2forest/intro2.png",
+      "size": 141859
+    },
+    {
+      "path": "images/s2forest/intro2.src",
+      "size": 9
+    },
+    {
+      "path": "images/s2forest/memory1.png",
+      "size": 178505
+    },
+    {
+      "path": "images/s2forest/memory10.png",
+      "size": 18134
+    },
+    {
+      "path": "images/s2forest/memory11.png",
+      "size": 24049
+    },
+    {
+      "path": "images/s2forest/memory12.png",
+      "size": 24235
+    },
+    {
+      "path": "images/s2forest/memory13.png",
+      "size": 27341
+    },
+    {
+      "path": "images/s2forest/memory2.png",
+      "size": 152773
+    },
+    {
+      "path": "images/s2forest/memory3.png",
+      "size": 127379
+    },
+    {
+      "path": "images/s2forest/memory4.png",
+      "size": 101888
+    },
+    {
+      "path": "images/s2forest/memory5.png",
+      "size": 15933
+    },
+    {
+      "path": "images/s2forest/memory6.png",
+      "size": 19719
+    },
+    {
+      "path": "images/s2forest/memory7.png",
+      "size": 25643
+    },
+    {
+      "path": "images/s2forest/memory8.png",
+      "size": 25605
+    },
+    {
+      "path": "images/s2forest/memory9.png",
+      "size": 29660
+    },
+    {
+      "path": "images/screeneffect.png",
+      "size": 170356
+    },
+    {
+      "path": "images/shit.png",
+      "size": 3458
+    },
+    {
+      "path": "images/sick.png",
+      "size": 3945
+    },
+    {
+      "path": "images/silhouettebg.png",
+      "size": 90443
+    },
+    {
+      "path": "images/splash.png",
+      "size": 62377
+    },
+    {
+      "path": "images/splash.xml",
+      "size": 503
+    },
+    {
+      "path": "images/SplashOG.png",
+      "size": 89854
+    },
+    {
+      "path": "images/SplashOG.txt",
+      "size": 69
+    },
+    {
+      "path": "images/SplashOG.xml",
+      "size": 4710
+    },
+    {
+      "path": "images/tinky.png",
+      "size": 114704
+    },
+    {
+      "path": "images/vanessa/a.png",
+      "size": 7927
+    },
+    {
+      "path": "images/vanessa/bg.png",
+      "size": 28612
+    },
+    {
+      "path": "images/vanessa/down.png",
+      "size": 18109
+    },
+    {
+      "path": "images/vanessa/up.png",
+      "size": 17911
+    },
+    {
+      "path": "songs/morning-patrol/Inst.ogg",
+      "size": 1370782
+    },
+    {
+      "path": "songs/nocturnal-protocol/Inst.ogg",
+      "size": 1300563
+    },
+    {
+      "path": "songs/the-lions-mouth/Inst.ogg",
+      "size": 1722980
+    },
+    {
+      "path": "songs/twistedtoescanon/Inst.ogg",
+      "size": 3706802
+    },
+    {
+      "path": "songs/twistedtoescanon/Voices.ogg",
+      "size": 3559529
+    },
+    {
+      "path": "sounds/intro1.ogg",
+      "size": 5387
+    },
+    {
+      "path": "sounds/intro2.ogg",
+      "size": 6240
+    },
+    {
+      "path": "sounds/intro3.ogg",
+      "size": 5844
+    },
+    {
+      "path": "sounds/introgo.ogg",
+      "size": 10190
+    },
+    {
+      "path": "sounds/loss.ogg",
+      "size": 3708
+    },
+    {
+      "path": "stages/canon.json",
+      "size": 285
+    },
+    {
+      "path": "stages/canon.lua",
+      "size": 888
+    },
+    {
+      "path": "stages/forest.json",
+      "size": 282
+    },
+    {
+      "path": "stages/forest.lua",
+      "size": 13300
+    },
+    {
+      "path": "stages/outsidenight.json",
+      "size": 285
+    },
+    {
+      "path": "stages/outsidenight.lua",
+      "size": 961
+    },
+    {
+      "path": "stages/s2forest.json",
+      "size": 282
+    },
+    {
+      "path": "stages/s2forest.lua",
+      "size": 14227
+    },
+    {
+      "path": "stages/silhouette.json",
+      "size": 285
+    },
+    {
+      "path": "stages/silhouette.lua",
+      "size": 703
+    },
+    {
+      "path": "stages/tubbytronic_superdome.json",
+      "size": 282
+    },
+    {
+      "path": "stages/tubbytronic_superdome.lua",
+      "size": 20441
+    },
+    {
+      "path": "videos/afight.webm",
+      "size": 247534
+    },
+    {
+      "path": "videos/dance.webm",
+      "size": 2330433
+    },
+    {
+      "path": "videos/dipsylol.webm",
+      "size": 128504
+    },
+    {
+      "path": "videos/ending1.webm",
+      "size": 1310498
+    },
+    {
+      "path": "videos/ending2.webm",
+      "size": 921503
+    },
+    {
+      "path": "videos/endingmp.webm",
+      "size": 471560
+    },
+    {
+      "path": "videos/fightdrop.webm",
+      "size": 1274699
+    },
+    {
+      "path": "videos/gdwalk.webm",
+      "size": 179809
+    },
+    {
+      "path": "videos/gdwalk2.webm",
+      "size": 510647
+    },
+    {
+      "path": "videos/gfd.webm",
+      "size": 48417
+    },
+    {
+      "path": "videos/guardianattack.webm",
+      "size": 693603
+    },
+    {
+      "path": "videos/guardianready.webm",
+      "size": 94028
+    },
+    {
+      "path": "videos/intro1.webm",
+      "size": 4053369
+    },
+    {
+      "path": "videos/intromp.webm",
+      "size": 606042
+    },
+    {
+      "path": "videos/manifest.json",
+      "size": 627
+    },
+    {
+      "path": "videos/tankf.webm",
+      "size": 178197
+    },
+    {
+      "path": "videos/walk1.webm",
+      "size": 412774
+    },
+    {
+      "path": "videos/walk2.webm",
+      "size": 666311
+    },
+    {
+      "path": "videos/walk3.webm",
+      "size": 663249
+    },
+    {
+      "path": "videos/walkmp.webm",
+      "size": 5642076
+    }
+  ]
+}
