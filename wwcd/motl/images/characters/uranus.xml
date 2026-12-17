@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="urANUS.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="Idle0000" x="1263" y="0" width="307" height="650" frameX="0" frameY="0" frameWidth="303" frameHeight="646"/>
+	<SubTexture name="Left0000" x="951" y="0" width="312" height="655" frameX="2" frameY="2" frameWidth="308" frameHeight="651"/>
+	<SubTexture name="Left10000" x="951" y="0" width="312" height="655" frameX="2" frameY="2" frameWidth="308" frameHeight="651"/>
+	<SubTexture name="Left20000" x="637" y="0" width="314" height="653" frameX="0" frameY="0" frameWidth="310" frameHeight="649"/>
+	<SubTexture name="Down0000" x="909" y="681" width="294" height="630" frameX="3" frameY="-10" frameWidth="290" frameHeight="626"/>
+	<SubTexture name="Down10000" x="909" y="681" width="294" height="630" frameX="3" frameY="-10" frameWidth="290" frameHeight="626"/>
+	<SubTexture name="Down20000" x="610" y="681" width="299" height="640" frameX="0" frameY="0" frameWidth="295" frameHeight="636"/>
+	<SubTexture name="Up0000" x="0" y="0" width="328" height="681" frameX="6" frameY="13" frameWidth="324" frameHeight="677"/>
+	<SubTexture name="Up10000" x="0" y="0" width="328" height="681" frameX="6" frameY="13" frameWidth="324" frameHeight="677"/>
+	<SubTexture name="Up20000" x="328" y="0" width="309" height="668" frameX="0" frameY="0" frameWidth="305" frameHeight="664"/>
+	<SubTexture name="Right0000" x="0" y="681" width="305" height="649" frameX="-9" frameY="0" frameWidth="301" frameHeight="645"/>
+	<SubTexture name="Right10000" x="0" y="681" width="305" height="649" frameX="-9" frameY="0" frameWidth="301" frameHeight="645"/>
+	<SubTexture name="Right20000" x="305" y="681" width="305" height="649" frameX="0" frameY="0" frameWidth="301" frameHeight="645"/>
+</TextureAtlas>

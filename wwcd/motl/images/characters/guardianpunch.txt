@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="guardianpunch.png">
+	<!-- Optimize By VGPH Mods Ofc Duh-->
+	<SubTexture name="idle0000" x="0" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+	<SubTexture name="punch0000" x="431" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+	<SubTexture name="punch0001" x="862" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+	<SubTexture name="punch0002" x="1293" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+	<SubTexture name="punch0003" x="1724" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+	<SubTexture name="punch0004" x="2155" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+	<SubTexture name="punch0005" x="2586" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+	<SubTexture name="punch0006" x="3017" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+	<SubTexture name="punch0007" x="0" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0008" x="244" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0009" x="488" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0010" x="732" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0011" x="976" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0012" x="1220" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0013" x="1464" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0014" x="1708" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0015" x="1952" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0016" x="2196" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0017" x="2440" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0018" x="2684" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0019" x="2928" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0020" x="3172" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0021" x="3416" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0022" x="0" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0023" x="244" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0024" x="488" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0025" x="732" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0026" x="976" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0027" x="1220" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0028" x="1464" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0029" x="1708" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0030" x="1952" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0031" x="2196" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0032" x="2440" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0033" x="2684" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0034" x="2928" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0035" x="3172" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0036" x="3416" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0037" x="0" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0038" x="244" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0039" x="488" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0040" x="732" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0041" x="976" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0042" x="1220" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0043" x="1464" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0044" x="1708" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0045" x="1952" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0046" x="2196" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0047" x="2440" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0048" x="2684" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0049" x="2928" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0050" x="3172" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0051" x="3416" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0052" x="0" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0053" x="244" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0054" x="488" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0055" x="732" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0056" x="976" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0057" x="1220" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0058" x="1464" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0059" x="1708" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0060" x="1952" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0061" x="2196" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0062" x="2440" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0063" x="2684" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0064" x="2928" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0065" x="3172" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0066" x="3416" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0067" x="0" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0068" x="244" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0069" x="488" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0070" x="732" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0071" x="976" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0072" x="1220" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0073" x="1464" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0074" x="1708" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0075" x="1952" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0076" x="2196" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0077" x="2440" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0078" x="2684" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0079" x="2928" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0080" x="3172" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0081" x="3416" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0082" x="0" y="2399" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0083" x="244" y="2399" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0084" x="488" y="2399" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0085" x="732" y="2399" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0086" x="976" y="2399" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0087" x="1220" y="2399" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0088" x="1464" y="2399" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0089" x="1708" y="2399" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0090" x="1952" y="2399" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0091" x="2196" y="2399" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0092" x="2440" y="2399" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0093" x="2684" y="2399" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0094" x="2928" y="2399" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0095" x="3172" y="2399" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0096" x="3416" y="2399" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0097" x="0" y="2830" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0098" x="244" y="2830" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0099" x="488" y="2830" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0100" x="732" y="2830" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0101" x="976" y="2830" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0102" x="1220" y="2830" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0103" x="1464" y="2830" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0104" x="1708" y="2830" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0105" x="1952" y="2830" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0106" x="2196" y="2830" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0107" x="2440" y="2830" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0108" x="2684" y="2830" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0109" x="2928" y="2830" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0110" x="3172" y="2830" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0111" x="3416" y="2830" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0112" x="0" y="3261" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0113" x="244" y="3261" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0114" x="488" y="3261" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0115" x="732" y="3261" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0116" x="976" y="3261" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0117" x="1220" y="3261" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0118" x="1464" y="3261" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0119" x="1708" y="3261" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0120" x="1952" y="3261" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0121" x="2196" y="3261" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0122" x="2440" y="3261" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="punch0123" x="0" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+</TextureAtlas>

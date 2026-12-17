@@ -1,0 +1,47 @@
+{
+    "animations": [
+        {
+            "loop": false,
+            "offsets": [
+                -105,
+                -80
+            ],
+            "anim": "idle",
+            "fps": 12,
+            "name": "idle",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -105,
+                -80
+            ],
+            "anim": "dance",
+            "fps": 12,
+            "name": "idle",
+            "indices": []
+        }
+    ],
+    "vocals_file": "",
+    "no_antialiasing": true,
+    "image": "characters/morningpatrol/laalaa_dance",
+    "position": [
+        205,
+        -262
+    ],
+    "healthicon": "laalaa",
+    "flip_x": false,
+    "healthbar_colors": [
+        219,
+        193,
+        64
+    ],
+    "camera_position": [
+        90,
+        -70
+    ],
+    "sing_duration": 4,
+    "scale": 3.1999999999999997,
+    "_editor_isPlayer": false
+}

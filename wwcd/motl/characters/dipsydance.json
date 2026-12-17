@@ -1,0 +1,36 @@
+{
+    "animations": [
+        {
+            "offsets": [
+                -161,
+                -91
+            ],
+            "indices": [],
+            "fps": 24,
+            "anim": "idle",
+            "loop": true,
+            "name": "perreo"
+        }
+    ],
+    "vocals_file": "",
+    "no_antialiasing": true,
+    "image": "characters/thelionsmouth/DipsyDancing",
+    "position": [
+        600,
+        -155
+    ],
+    "healthicon": "dipsy",
+    "flip_x": false,
+    "healthbar_colors": [
+        71,
+        71,
+        42
+    ],
+    "camera_position": [
+        770,
+        -135
+    ],
+    "sing_duration": 4,
+    "scale": 6.909090909090908,
+    "_editor_isPlayer": false
+}

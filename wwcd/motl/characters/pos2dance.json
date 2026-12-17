@@ -1,0 +1,47 @@
+{
+    "animations": [
+        {
+            "offsets": [
+                -105,
+                -80
+            ],
+            "loop": false,
+            "fps": 12,
+            "anim": "idle",
+            "indices": [],
+            "name": "idle"
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -105,
+                -80
+            ],
+            "anim": "dance",
+            "fps": 13,
+            "name": "idle",
+            "indices": []
+        }
+    ],
+    "vocals_file": "",
+    "no_antialiasing": true,
+    "image": "characters/morningpatrol/po_dance",
+    "position": [
+        205,
+        -262
+    ],
+    "healthicon": "po",
+    "flip_x": false,
+    "healthbar_colors": [
+        125,
+        33,
+        36
+    ],
+    "camera_position": [
+        90,
+        -70
+    ],
+    "sing_duration": 4,
+    "scale": 3.1999999999999997,
+    "_editor_isPlayer": false
+}

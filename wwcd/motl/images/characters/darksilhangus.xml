@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="darksilhANGUS.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="Idle0000" x="1262" y="0" width="307" height="650" frameX="0" frameY="0" frameWidth="303" frameHeight="646"/>
+	<SubTexture name="Left0000" x="950" y="0" width="312" height="655" frameX="2" frameY="2" frameWidth="308" frameHeight="651"/>
+	<SubTexture name="Left10000" x="950" y="0" width="312" height="655" frameX="2" frameY="2" frameWidth="308" frameHeight="651"/>
+	<SubTexture name="Left20000" x="636" y="0" width="314" height="653" frameX="0" frameY="0" frameWidth="310" frameHeight="649"/>
+	<SubTexture name="Down0000" x="909" y="680" width="295" height="630" frameX="5" frameY="-10" frameWidth="291" frameHeight="626"/>
+	<SubTexture name="Down10000" x="909" y="680" width="295" height="630" frameX="5" frameY="-10" frameWidth="291" frameHeight="626"/>
+	<SubTexture name="Down20000" x="611" y="680" width="298" height="640" frameX="0" frameY="0" frameWidth="294" frameHeight="636"/>
+	<SubTexture name="Up0000" x="0" y="0" width="327" height="680" frameX="6" frameY="12" frameWidth="323" frameHeight="676"/>
+	<SubTexture name="Up10000" x="0" y="0" width="327" height="680" frameX="6" frameY="12" frameWidth="323" frameHeight="676"/>
+	<SubTexture name="Up20000" x="327" y="0" width="309" height="668" frameX="0" frameY="0" frameWidth="305" frameHeight="664"/>
+	<SubTexture name="Right0000" x="306" y="680" width="305" height="650" frameX="-9" frameY="0" frameWidth="301" frameHeight="646"/>
+	<SubTexture name="Right10000" x="306" y="680" width="305" height="650" frameX="-9" frameY="0" frameWidth="301" frameHeight="646"/>
+	<SubTexture name="Right20000" x="0" y="680" width="306" height="650" frameX="0" frameY="0" frameWidth="302" frameHeight="646"/>
+</TextureAtlas>

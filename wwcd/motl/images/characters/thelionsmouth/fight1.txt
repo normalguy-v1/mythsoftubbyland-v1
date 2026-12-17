@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="fight1.png">
+	<!-- Optimize By VGPH Mods Ofc Duh-->
+	<SubTexture name="fight10000" x="0" y="0" width="480" height="360" frameX="0" frameY="0" frameWidth="481" frameHeight="361"/>
+	<SubTexture name="fight10001" x="482" y="0" width="480" height="360" frameX="0" frameY="0" frameWidth="481" frameHeight="361"/>
+	<SubTexture name="fight10002" x="964" y="0" width="480" height="360" frameX="0" frameY="0" frameWidth="481" frameHeight="361"/>
+	<SubTexture name="fight10003" x="1446" y="0" width="480" height="360" frameX="0" frameY="0" frameWidth="481" frameHeight="361"/>
+	<SubTexture name="fight10004" x="1928" y="0" width="480" height="360" frameX="0" frameY="0" frameWidth="481" frameHeight="361"/>
+	<SubTexture name="fight10005" x="2410" y="0" width="480" height="360" frameX="0" frameY="0" frameWidth="481" frameHeight="361"/>
+	<SubTexture name="fight10006" x="0" y="362" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10007" x="362" y="362" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10008" x="724" y="362" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10009" x="1086" y="362" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10010" x="1448" y="362" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10011" x="1810" y="362" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10012" x="2172" y="362" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10013" x="2534" y="362" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10014" x="2896" y="362" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10015" x="0" y="844" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10016" x="362" y="844" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10017" x="724" y="844" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10018" x="1086" y="844" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10019" x="1448" y="844" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10020" x="1810" y="844" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10021" x="2172" y="844" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10022" x="2534" y="844" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10023" x="2896" y="844" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10024" x="0" y="1326" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10025" x="362" y="1326" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10026" x="724" y="1326" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10027" x="1086" y="1326" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10028" x="1448" y="1326" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10029" x="1810" y="1326" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10030" x="2172" y="1326" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10031" x="2534" y="1326" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10032" x="2896" y="1326" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10033" x="0" y="1808" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10034" x="362" y="1808" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10035" x="724" y="1808" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10036" x="1086" y="1808" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10037" x="1448" y="1808" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10038" x="1810" y="1808" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10039" x="2172" y="1808" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10040" x="2534" y="1808" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10041" x="2896" y="1808" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10042" x="0" y="2290" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10043" x="362" y="2290" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10044" x="724" y="2290" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10045" x="1086" y="2290" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10046" x="1448" y="2290" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10047" x="1810" y="2290" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10048" x="2172" y="2290" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10049" x="2534" y="2290" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10050" x="2896" y="2290" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10051" x="0" y="2772" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10052" x="362" y="2772" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="fight10053" x="724" y="2772" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+	<SubTexture name="idle0000" x="724" y="2772" width="360" height="480" frameX="0" frameY="0" frameWidth="481" frameHeight="361" rotated="true"/>
+</TextureAtlas>

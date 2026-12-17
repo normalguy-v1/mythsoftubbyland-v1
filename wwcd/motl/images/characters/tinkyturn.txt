@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="tinkyturn.png">
+	<!-- Optimize By VGPH Mods Ofc Duh-->
+	<SubTexture name="idle0000" x="0" y="0" width="719" height="405" frameX="0" frameY="0" frameWidth="721" frameHeight="407"/>
+	<SubTexture name="turn0000" x="1161" y="1592" width="272" height="298" frameX="-195" frameY="-107" frameWidth="719" frameHeight="407"/>
+	<SubTexture name="turn0001" x="885" y="1592" width="274" height="299" frameX="-194" frameY="-106" frameWidth="719" frameHeight="407"/>
+	<SubTexture name="turn0002" x="601" y="1592" width="282" height="302" frameX="-189" frameY="-103" frameWidth="719" frameHeight="407"/>
+	<SubTexture name="turn0003" x="307" y="1592" width="292" height="305" frameX="-183" frameY="-100" frameWidth="719" frameHeight="407"/>
+	<SubTexture name="turn0004" x="0" y="1592" width="305" height="310" frameX="-175" frameY="-95" frameWidth="719" frameHeight="407"/>
+	<SubTexture name="turn0005" x="1540" y="1260" width="316" height="320" frameX="-166" frameY="-89" frameWidth="719" frameHeight="407" rotated="true"/>
+	<SubTexture name="turn0006" x="1206" y="1260" width="332" height="321" frameX="-159" frameY="-84" frameWidth="719" frameHeight="407"/>
+	<SubTexture name="turn0007" x="543" y="1260" width="337" height="326" frameX="-155" frameY="-79" frameWidth="719" frameHeight="407"/>
+	<SubTexture name="turn0008" x="1463" y="921" width="338" height="331" frameX="-154" frameY="-74" frameWidth="719" frameHeight="407"/>
+	<SubTexture name="turn0009" x="336" y="921" width="338" height="333" frameX="-153" frameY="-72" frameWidth="719" frameHeight="407"/>
+	<SubTexture name="turn0010" x="732" y="407" width="337" height="334" frameX="-154" frameY="-71" frameWidth="719" frameHeight="407"/>
+	<SubTexture name="turn0011" x="1071" y="407" width="337" height="334" frameX="-154" frameY="-71" frameWidth="719" frameHeight="407"/>
+	<SubTexture name="turn0012" x="1410" y="407" width="337" height="334" frameX="-154" frameY="-71" frameWidth="719" frameHeight="407"/>
+	<SubTexture name="turn0013" x="0" y="921" width="334" height="337" frameX="-155" frameY="-71" frameWidth="719" frameHeight="407" rotated="true"/>
+	<SubTexture name="turn0014" x="676" y="921" width="337" height="333" frameX="-155" frameY="-72" frameWidth="719" frameHeight="407"/>
+	<SubTexture name="turn0015" x="407" y="407" width="323" height="335" frameX="-160" frameY="-70" frameWidth="719" frameHeight="407"/>
+	<SubTexture name="turn0016" x="1015" y="921" width="229" height="333" frameX="-196" frameY="-72" frameWidth="719" frameHeight="407"/>
+	<SubTexture name="turn0017" x="0" y="1260" width="210" height="330" frameX="-222" frameY="-75" frameWidth="719" frameHeight="407"/>
+	<SubTexture name="turn0018" x="1246" y="921" width="215" height="332" frameX="-224" frameY="-73" frameWidth="719" frameHeight="407"/>
+	<SubTexture name="turn0019" x="882" y="1260" width="322" height="323" frameX="-149" frameY="-83" frameWidth="719" frameHeight="407" rotated="true"/>
+	<SubTexture name="turn0020" x="212" y="1260" width="329" height="330" frameX="-150" frameY="-76" frameWidth="719" frameHeight="407" rotated="true"/>
+	<SubTexture name="turn0021" x="1442" y="0" width="356" height="380" frameX="-120" frameY="-49" frameWidth="719" frameHeight="407" rotated="true"/>
+	<SubTexture name="turn0022" x="0" y="407" width="405" height="512" frameX="-50" frameY="0" frameWidth="719" frameHeight="407" rotated="true"/>
+	<SubTexture name="turn0023" x="721" y="0" width="719" height="405" frameX="0" frameY="0" frameWidth="721" frameHeight="407"/>
+	<SubTexture name="turn0024" x="0" y="0" width="719" height="405" frameX="0" frameY="0" frameWidth="721" frameHeight="407"/>
+</TextureAtlas>

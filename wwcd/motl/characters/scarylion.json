@@ -1,0 +1,47 @@
+{
+    "animations": [
+        {
+            "loop": true,
+            "offsets": [
+                -143,
+                -80
+            ],
+            "anim": "idle",
+            "fps": 23,
+            "name": "idle",
+            "indices": []
+        },
+        {
+            "offsets": [
+                -143,
+                -80
+            ],
+            "indices": [],
+            "fps": 24,
+            "anim": "scary",
+            "loop": false,
+            "name": "scary"
+        }
+    ],
+    "vocals_file": "",
+    "no_antialiasing": true,
+    "image": "characters/thelionsmouth/scarylion",
+    "position": [
+        -535,
+        -155
+    ],
+    "healthicon": "guardian",
+    "flip_x": true,
+    "healthbar_colors": [
+        243,
+        243,
+        243
+    ],
+    "camera_position": [
+        770,
+        -135
+    ],
+    "sing_duration": 4,
+    "scale": 6.333333333333333,
+    "_editor_isPlayer": true
+}

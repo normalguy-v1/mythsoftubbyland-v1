@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="scarylion.png">
+	<!-- Optimize By VGPH Mods Ofc Duh-->
+	<SubTexture name="idle0000" x="0" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+	<SubTexture name="scary0000" x="431" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+	<SubTexture name="scary0001" x="862" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+	<SubTexture name="scary0002" x="1293" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+	<SubTexture name="scary0003" x="1293" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+	<SubTexture name="scary0004" x="1724" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+	<SubTexture name="scary0005" x="0" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0006" x="244" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0007" x="488" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0008" x="732" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0009" x="976" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0010" x="1220" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0011" x="1464" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0012" x="1708" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0013" x="1952" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0014" x="2196" y="244" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0015" x="0" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0016" x="244" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0017" x="488" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0018" x="732" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0019" x="976" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0020" x="1220" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0021" x="1464" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0022" x="1708" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0023" x="1952" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0024" x="2196" y="675" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0025" x="0" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0026" x="244" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0027" x="488" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0028" x="732" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0029" x="732" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0030" x="976" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0031" x="976" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0032" x="1220" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0033" x="1464" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0034" x="1708" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0035" x="1952" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0036" x="2196" y="1106" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0037" x="0" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0038" x="0" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0039" x="244" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0040" x="244" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0041" x="488" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0042" x="488" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0043" x="732" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0044" x="732" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0045" x="976" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0046" x="976" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0047" x="1220" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0048" x="1220" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0049" x="1464" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0050" x="1464" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0051" x="1464" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0052" x="1708" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0053" x="1952" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0054" x="2196" y="1537" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0055" x="0" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0056" x="244" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0057" x="244" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0058" x="488" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0059" x="488" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0060" x="732" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0061" x="732" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0062" x="976" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0063" x="976" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0064" x="1220" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0065" x="1220" y="1968" width="242" height="429" frameX="0" frameY="0" frameWidth="430" frameHeight="243" rotated="true"/>
+	<SubTexture name="scary0066" x="0" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+	<SubTexture name="scary0067" x="0" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+	<SubTexture name="scary0068" x="0" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+	<SubTexture name="scary0069" x="0" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+	<SubTexture name="scary0070" x="0" y="0" width="429" height="242" frameX="0" frameY="0" frameWidth="430" frameHeight="243"/>
+</TextureAtlas>

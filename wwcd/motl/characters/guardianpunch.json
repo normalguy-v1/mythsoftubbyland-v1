@@ -1,0 +1,47 @@
+{
+    "animations": [
+        {
+            "offsets": [
+                -143,
+                -80
+            ],
+            "loop": true,
+            "fps": 23,
+            "anim": "idle",
+            "indices": [],
+            "name": "idle"
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -143,
+                -80
+            ],
+            "anim": "punch",
+            "fps": 24,
+            "name": "punch",
+            "indices": []
+        }
+    ],
+    "vocals_file": "",
+    "no_antialiasing": true,
+    "image": "characters/guardianpunch",
+    "position": [
+        -700,
+        -155
+    ],
+    "healthicon": "guardianglow",
+    "flip_x": true,
+    "healthbar_colors": [
+        243,
+        243,
+        243
+    ],
+    "camera_position": [
+        620,
+        -135
+    ],
+    "sing_duration": 4,
+    "scale": 6.333333333333333,
+    "_editor_isPlayer": true
+}

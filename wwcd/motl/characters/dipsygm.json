@@ -1,0 +1,91 @@
+{
+    "animations": [
+        {
+            "offsets": [
+                -50,
+                0
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "danceLeft",
+            "indices": [],
+            "name": "danceLeft"
+        },
+        {
+            "offsets": [
+                -50,
+                0
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "danceRight",
+            "indices": [],
+            "name": "danceRight"
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -50,
+                0
+            ],
+            "anim": "singLEFT",
+            "fps": 24,
+            "name": "left",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -50,
+                0
+            ],
+            "anim": "singUP",
+            "fps": 24,
+            "name": "up",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -50,
+                0
+            ],
+            "anim": "singRIGHT",
+            "fps": 24,
+            "name": "right",
+            "indices": []
+        },
+        {
+            "offsets": [
+                -50,
+                0
+            ],
+            "indices": [],
+            "fps": 24,
+            "anim": "singDOWN",
+            "loop": false,
+            "name": "down"
+        }
+    ],
+    "vocals_file": "",
+    "no_antialiasing": true,
+    "image": "characters/thelionsmouth/DipsyGM",
+    "position": [
+        550,
+        -155
+    ],
+    "healthicon": "dipsy",
+    "flip_x": false,
+    "healthbar_colors": [
+        71,
+        71,
+        42
+    ],
+    "camera_position": [
+        -1360,
+        -135
+    ],
+    "sing_duration": 4,
+    "scale": 3.8,
+    "_editor_isPlayer": false
+}

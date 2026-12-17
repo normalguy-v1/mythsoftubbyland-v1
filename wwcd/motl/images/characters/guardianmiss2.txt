@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="guardianmiss2.png">
+	<!-- Optimize By VGPH Mods Ofc Duh-->
+	<SubTexture name="idle0000" x="0" y="0" width="431" height="243" frameX="0" frameY="0" frameWidth="432" frameHeight="244"/>
+	<SubTexture name="miss0000" x="0" y="0" width="431" height="243" frameX="0" frameY="0" frameWidth="432" frameHeight="244"/>
+	<SubTexture name="miss0001" x="433" y="0" width="431" height="243" frameX="0" frameY="0" frameWidth="432" frameHeight="244"/>
+	<SubTexture name="miss0002" x="866" y="0" width="431" height="243" frameX="0" frameY="0" frameWidth="432" frameHeight="244"/>
+	<SubTexture name="miss0003" x="1299" y="0" width="431" height="243" frameX="0" frameY="0" frameWidth="432" frameHeight="244"/>
+	<SubTexture name="miss0004" x="1732" y="0" width="431" height="243" frameX="0" frameY="0" frameWidth="432" frameHeight="244"/>
+	<SubTexture name="miss0005" x="2165" y="0" width="431" height="243" frameX="0" frameY="0" frameWidth="432" frameHeight="244"/>
+	<SubTexture name="miss0006" x="2598" y="0" width="431" height="243" frameX="0" frameY="0" frameWidth="432" frameHeight="244"/>
+	<SubTexture name="miss0007" x="0" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0008" x="245" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0009" x="490" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0010" x="735" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0011" x="980" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0012" x="1225" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0013" x="1470" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0014" x="1715" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0015" x="1960" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0016" x="2205" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0017" x="2450" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0018" x="2695" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0019" x="0" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0020" x="245" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0021" x="490" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0022" x="735" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0023" x="980" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0024" x="1225" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0025" x="1470" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0026" x="1715" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0027" x="1960" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0028" x="2205" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0029" x="2450" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0030" x="2695" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0031" x="0" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0032" x="245" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0033" x="490" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0034" x="735" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0035" x="980" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0036" x="1225" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0037" x="1470" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0038" x="1715" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0039" x="1960" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0040" x="2205" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0041" x="2450" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0042" x="2695" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0043" x="0" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0044" x="245" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0045" x="490" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0046" x="735" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0047" x="980" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0048" x="1225" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0049" x="1470" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0050" x="1715" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0051" x="1960" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0052" x="2205" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0053" x="2450" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0054" x="2695" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0055" x="0" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0056" x="245" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0057" x="490" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0058" x="735" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0059" x="980" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0060" x="1225" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0061" x="1470" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0062" x="1715" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0063" x="1960" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0064" x="2205" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0065" x="2450" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0066" x="2695" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0067" x="0" y="2410" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0068" x="245" y="2410" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0069" x="490" y="2410" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0070" x="735" y="2410" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0071" x="980" y="2410" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0072" x="1225" y="2410" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0073" x="1470" y="2410" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0074" x="1715" y="2410" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0075" x="1960" y="2410" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0076" x="2205" y="2410" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0077" x="2450" y="2410" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="miss0078" x="2450" y="2410" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+</TextureAtlas>

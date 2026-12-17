@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="gameoverLion.png">
+	<!-- Optimize By VGPH Mods Ofc Duh-->
+	<SubTexture name="deathLoop0000" x="0" y="0" width="320" height="240" frameX="0" frameY="0" frameWidth="320" frameHeight="240"/>
+	<SubTexture name="deathLoop0001" x="322" y="0" width="320" height="240" frameX="0" frameY="0" frameWidth="320" frameHeight="240"/>
+	<SubTexture name="deathLoop0002" x="644" y="0" width="320" height="240" frameX="0" frameY="0" frameWidth="320" frameHeight="240"/>
+	<SubTexture name="deathLoop0003" x="966" y="0" width="320" height="240" frameX="0" frameY="0" frameWidth="320" frameHeight="240"/>
+	<SubTexture name="deathLoop0004" x="1288" y="0" width="320" height="240" frameX="0" frameY="0" frameWidth="320" frameHeight="240"/>
+	<SubTexture name="deathLoop0005" x="1610" y="0" width="320" height="240" frameX="0" frameY="0" frameWidth="320" frameHeight="240"/>
+	<SubTexture name="deathLoop0006" x="1932" y="0" width="320" height="240" frameX="0" frameY="0" frameWidth="320" frameHeight="240"/>
+	<SubTexture name="deathLoop0007" x="2254" y="0" width="320" height="240" frameX="0" frameY="0" frameWidth="320" frameHeight="240"/>
+	<SubTexture name="deathLoop0008" x="2576" y="0" width="320" height="240" frameX="0" frameY="0" frameWidth="320" frameHeight="240"/>
+	<SubTexture name="deathLoop0009" x="2898" y="0" width="320" height="240" frameX="0" frameY="0" frameWidth="320" frameHeight="240"/>
+	<SubTexture name="deathLoop0010" x="0" y="242" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0011" x="242" y="242" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0012" x="484" y="242" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0013" x="726" y="242" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0014" x="968" y="242" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0015" x="1210" y="242" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0016" x="1452" y="242" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0017" x="1694" y="242" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0018" x="1936" y="242" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0019" x="2178" y="242" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0020" x="2420" y="242" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0021" x="2662" y="242" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0022" x="2904" y="242" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0023" x="0" y="564" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0024" x="242" y="564" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0025" x="484" y="564" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0026" x="726" y="564" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0027" x="968" y="564" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0028" x="1210" y="564" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0029" x="1452" y="564" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0030" x="1694" y="564" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0031" x="1936" y="564" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0032" x="2178" y="564" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0033" x="2420" y="564" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0034" x="2662" y="564" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0035" x="2904" y="564" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0036" x="0" y="886" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0037" x="242" y="886" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0038" x="484" y="886" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0039" x="726" y="886" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0040" x="968" y="886" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0041" x="1210" y="886" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0042" x="1452" y="886" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0043" x="1694" y="886" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0044" x="1936" y="886" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0045" x="2178" y="886" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0046" x="2420" y="886" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0047" x="2662" y="886" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0048" x="2904" y="886" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0049" x="0" y="1208" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0050" x="242" y="1208" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0051" x="484" y="1208" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0052" x="726" y="1208" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0053" x="968" y="1208" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0054" x="1210" y="1208" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0055" x="1452" y="1208" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0056" x="1694" y="1208" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0057" x="1936" y="1208" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0058" x="2178" y="1208" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0059" x="2420" y="1208" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0060" x="2662" y="1208" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0061" x="2904" y="1208" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0062" x="0" y="1530" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0063" x="242" y="1530" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0064" x="484" y="1530" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0065" x="726" y="1530" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0066" x="968" y="1530" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0067" x="1210" y="1530" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0068" x="1452" y="1530" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0069" x="1694" y="1530" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0070" x="1936" y="1530" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0071" x="2178" y="1530" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0072" x="2420" y="1530" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0073" x="2662" y="1530" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0074" x="2904" y="1530" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0075" x="0" y="1852" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0076" x="242" y="1852" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0077" x="484" y="1852" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0078" x="726" y="1852" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0079" x="968" y="1852" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0080" x="1210" y="1852" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0081" x="1452" y="1852" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0082" x="1694" y="1852" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0083" x="1936" y="1852" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0084" x="2178" y="1852" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0085" x="2420" y="1852" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0086" x="2662" y="1852" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0087" x="2904" y="1852" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0088" x="0" y="2174" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0089" x="242" y="2174" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0090" x="484" y="2174" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0091" x="726" y="2174" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0092" x="968" y="2174" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0093" x="1210" y="2174" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0094" x="1452" y="2174" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0095" x="1694" y="2174" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0096" x="1936" y="2174" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0097" x="2178" y="2174" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0098" x="2420" y="2174" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0099" x="2662" y="2174" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0100" x="2904" y="2174" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0101" x="0" y="2496" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0102" x="242" y="2496" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0103" x="484" y="2496" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0104" x="726" y="2496" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0105" x="968" y="2496" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0106" x="1210" y="2496" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0107" x="1452" y="2496" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0108" x="1694" y="2496" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0109" x="1936" y="2496" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0110" x="2178" y="2496" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0111" x="2420" y="2496" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0112" x="2662" y="2496" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0113" x="2904" y="2496" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0114" x="0" y="2818" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0115" x="242" y="2818" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0116" x="484" y="2818" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0117" x="726" y="2818" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0118" x="968" y="2818" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0119" x="1210" y="2818" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0120" x="1452" y="2818" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0121" x="1694" y="2818" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0122" x="1936" y="2818" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0123" x="2178" y="2818" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0124" x="2420" y="2818" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0125" x="2662" y="2818" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0126" x="2904" y="2818" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="deathLoop0127" x="0" y="3357" width="240" height="320" frameX="0" frameY="0" frameWidth="320" frameHeight="240" rotated="true"/>
+	<SubTexture name="firstDeath0000" x="0" y="0" width="320" height="240" frameX="0" frameY="0" frameWidth="320" frameHeight="240"/>
+	<SubTexture name="deathConfirm0000" x="0" y="0" width="320" height="240" frameX="0" frameY="0" frameWidth="320" frameHeight="240"/>
+</TextureAtlas>

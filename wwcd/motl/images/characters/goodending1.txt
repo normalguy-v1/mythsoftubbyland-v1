@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="goodending1.png">
+	<!-- Optimize By VGPH Mods Ofc Duh-->
+	<SubTexture name="ending0000" x="0" y="0" width="431" height="243" frameX="0" frameY="0" frameWidth="432" frameHeight="244"/>
+	<SubTexture name="ending0001" x="433" y="0" width="431" height="243" frameX="0" frameY="0" frameWidth="432" frameHeight="244"/>
+	<SubTexture name="ending0002" x="866" y="0" width="431" height="243" frameX="0" frameY="0" frameWidth="432" frameHeight="244"/>
+	<SubTexture name="ending0003" x="1299" y="0" width="431" height="243" frameX="0" frameY="0" frameWidth="432" frameHeight="244"/>
+	<SubTexture name="ending0004" x="1732" y="0" width="431" height="243" frameX="0" frameY="0" frameWidth="432" frameHeight="244"/>
+	<SubTexture name="ending0005" x="0" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0006" x="245" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0007" x="490" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0008" x="735" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0009" x="980" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0010" x="1225" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0011" x="1470" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0012" x="1715" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0013" x="1960" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0014" x="2205" y="245" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0015" x="0" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0016" x="245" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0017" x="490" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0018" x="735" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0019" x="980" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0020" x="1225" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0021" x="1470" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0022" x="1715" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0023" x="1960" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0024" x="2205" y="678" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0025" x="0" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0026" x="245" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0027" x="490" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0028" x="735" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0029" x="980" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0030" x="1225" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0031" x="1470" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0032" x="1715" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0033" x="1960" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0034" x="2205" y="1111" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0035" x="0" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0036" x="245" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0037" x="490" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0038" x="735" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0039" x="980" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0040" x="1225" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0041" x="1470" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0042" x="1715" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0043" x="1960" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0044" x="2205" y="1544" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0045" x="0" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0046" x="245" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0047" x="490" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0048" x="735" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0049" x="980" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0050" x="1225" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="ending0051" x="1470" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+	<SubTexture name="idle0000" x="1470" y="1977" width="243" height="431" frameX="0" frameY="0" frameWidth="432" frameHeight="244" rotated="true"/>
+</TextureAtlas>

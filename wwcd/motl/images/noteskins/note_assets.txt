@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="note_assets.png">
+<SubTexture name="arrowLEFT0000" x="0" y="0" width="160" height="160"/>
+<SubTexture name="left press0000" x="0" y="160" width="160" height="160"/>
+<SubTexture name="left confirm0000" x="0" y="320" width="160" height="160"/>
+<SubTexture name="purple0000" x="0" y="480" width="160" height="160"/>
+<SubTexture name="arrowDOWN0000" x="160" y="0" width="160" height="160"/>
+<SubTexture name="down press0000" x="160" y="160" width="160" height="160"/>
+<SubTexture name="down confirm0000" x="160" y="320" width="160" height="160"/>
+<SubTexture name="blue0000" x="160" y="480" width="160" height="160"/>
+<SubTexture name="arrowUP0000" x="320" y="0" width="160" height="160"/>
+<SubTexture name="up press0000" x="320" y="160" width="160" height="160"/>
+<SubTexture name="up confirm0000" x="320" y="320" width="160" height="160"/>
+<SubTexture name="green0000" x="320" y="480" width="160" height="160"/>
+<SubTexture name="arrowRIGHT0000" x="480" y="0" width="160" height="160"/>
+<SubTexture name="right press0000" x="480" y="160" width="160" height="160"/>
+<SubTexture name="right confirm0000" x="480" y="320" width="160" height="160"/>
+<SubTexture name="red0000" x="480" y="480" width="160" height="160"/>
+</TextureAtlas>

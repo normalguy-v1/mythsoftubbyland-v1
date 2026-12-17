@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="RobNuggetcn_Normal.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="409" y="1058" width="405" height="530" frameX="0" frameY="0" frameWidth="401" frameHeight="526"/>
+	<SubTexture name="idle20000" x="820" y="0" width="419" height="521" frameX="8" frameY="-10" frameWidth="415" frameHeight="517"/>
+	<SubTexture name="idle30000" x="409" y="1058" width="405" height="530" frameX="0" frameY="0" frameWidth="401" frameHeight="526"/>
+	<SubTexture name="idle40000" x="820" y="0" width="419" height="521" frameX="8" frameY="-10" frameWidth="415" frameHeight="517"/>
+	<SubTexture name="Left0000" x="0" y="1058" width="409" height="531" frameX="7" frameY="-3" frameWidth="405" frameHeight="527"/>
+	<SubTexture name="Left10000" x="0" y="1058" width="409" height="531" frameX="7" frameY="-3" frameWidth="405" frameHeight="527"/>
+	<SubTexture name="Left20000" x="1239" y="0" width="406" height="535" frameX="0" frameY="0" frameWidth="402" frameHeight="531"/>
+	<SubTexture name="Up0000" x="1645" y="0" width="384" height="564" frameX="-7" frameY="11" frameWidth="380" frameHeight="560"/>
+	<SubTexture name="Up10000" x="1645" y="0" width="384" height="564" frameX="-7" frameY="11" frameWidth="380" frameHeight="560"/>
+	<SubTexture name="Up20000" x="0" y="0" width="399" height="554" frameX="0" frameY="0" frameWidth="395" frameHeight="550"/>
+	<SubTexture name="Down0000" x="0" y="554" width="433" height="504" frameX="5" frameY="-19" frameWidth="429" frameHeight="500"/>
+	<SubTexture name="Down10000" x="0" y="554" width="433" height="504" frameX="5" frameY="-19" frameWidth="429" frameHeight="500"/>
+	<SubTexture name="Down20000" x="399" y="0" width="421" height="525" frameX="0" frameY="0" frameWidth="417" frameHeight="521"/>
+	<SubTexture name="Right0000" x="814" y="1058" width="399" height="529" frameX="-6" frameY="-5" frameWidth="395" frameHeight="525"/>
+	<SubTexture name="Right10000" x="814" y="1058" width="399" height="529" frameX="-6" frameY="-5" frameWidth="395" frameHeight="525"/>
+	<SubTexture name="Right20000" x="2029" y="0" width="397" height="533" frameX="0" frameY="0" frameWidth="393" frameHeight="529"/>
+</TextureAtlas>

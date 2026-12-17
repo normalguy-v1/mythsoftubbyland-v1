@@ -1,0 +1,80 @@
+{
+    "animations": [
+        {
+            "loop": false,
+            "offsets": [
+                -81,
+                -57
+            ],
+            "anim": "idle",
+            "fps": 24,
+            "name": "idle",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -81,
+                -57
+            ],
+            "anim": "singLEFT",
+            "fps": 24,
+            "name": "left",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -76,
+                -57
+            ],
+            "anim": "singUP",
+            "fps": 24,
+            "name": "up",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -76,
+                -57
+            ],
+            "anim": "singDOWN",
+            "fps": 24,
+            "name": "down",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -76,
+                -57
+            ],
+            "anim": "singRIGHT",
+            "fps": 24,
+            "name": "right",
+            "indices": []
+        }
+    ],
+    "vocals_file": "",
+    "no_antialiasing": true,
+    "image": "characters/guardianbd",
+    "position": [
+        -830,
+        -350
+    ],
+    "healthicon": "guardianglow",
+    "flip_x": true,
+    "healthbar_colors": [
+        255,
+        255,
+        255
+    ],
+    "camera_position": [
+        322,
+        -70
+    ],
+    "sing_duration": 4,
+    "scale": 2.7647058823529416,
+    "_editor_isPlayer": true
+}

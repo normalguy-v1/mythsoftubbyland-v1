@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="CANCARL.png">
+<SubTexture name="idle0000" x="501" y="1513" width="503" height="712" frameX="-600" frameY="-172" frameWidth="1642" frameHeight="920" />
+<SubTexture name="idle0001" x="0" y="1513" width="501" height="717" frameX="-601" frameY="-168" frameWidth="1642" frameHeight="920" />
+<SubTexture name="idle0002" x="1494" y="767" width="498" height="720" frameX="-602" frameY="-165" frameWidth="1642" frameHeight="920" />
+<SubTexture name="idle0003" x="1000" y="767" width="494" height="721" frameX="-604" frameY="-164" frameWidth="1642" frameHeight="920" />
+<SubTexture name="idle0004" x="1000" y="767" width="494" height="721" frameX="-604" frameY="-164" frameWidth="1642" frameHeight="920" />
+<SubTexture name="idle0005" x="1992" y="0" width="496" height="720" frameX="-603" frameY="-165" frameWidth="1642" frameHeight="920" />
+<SubTexture name="left0000" x="0" y="767" width="501" height="746" frameX="-561" frameY="-139" frameWidth="1642" frameHeight="920" />
+<SubTexture name="left0001" x="501" y="767" width="499" height="741" frameX="-566" frameY="-144" frameWidth="1642" frameHeight="920" />
+<SubTexture name="up0000" x="0" y="0" width="482" height="767" frameX="-601" frameY="-118" frameWidth="1642" frameHeight="920" />
+<SubTexture name="up0001" x="1507" y="0" width="485" height="753" frameX="-600" frameY="-132" frameWidth="1642" frameHeight="920" />
+<SubTexture name="down0000" x="1501" y="2230" width="514" height="677" frameX="-594" frameY="-208" frameWidth="1642" frameHeight="920" />
+<SubTexture name="down0001" x="1956" y="1513" width="510" height="690" frameX="-596" frameY="-195" frameWidth="1642" frameHeight="920" />
+<SubTexture name="right0000" x="482" y="0" width="514" height="757" frameX="-615" frameY="-128" frameWidth="1642" frameHeight="920" />
+<SubTexture name="right0001" x="996" y="0" width="511" height="754" frameX="-613" frameY="-131" frameWidth="1642" frameHeight="920" />
+<SubTexture name="fart0000" x="1004" y="1513" width="475" height="700" frameX="-609" frameY="-186" frameWidth="1642" frameHeight="920" />
+<SubTexture name="fart0001" x="1992" y="720" width="480" height="701" frameX="-616" frameY="-185" frameWidth="1642" frameHeight="920" />
+<SubTexture name="fart0002" x="1479" y="1513" width="477" height="700" frameX="-612" frameY="-186" frameWidth="1642" frameHeight="920" />
+<SubTexture name="cart0000" x="2488" y="684" width="480" height="683" frameX="-558" frameY="-202" frameWidth="1642" frameHeight="920" />
+<SubTexture name="cart0001" x="1018" y="2230" width="483" height="678" frameX="-575" frameY="-207" frameWidth="1642" frameHeight="920" />
+<SubTexture name="cart0002" x="2488" y="1367" width="486" height="679" frameX="-565" frameY="-206" frameWidth="1642" frameHeight="920" />
+<SubTexture name="shart0000" x="3501" y="0" width="536" height="650" frameX="-585" frameY="-233" frameWidth="1642" frameHeight="920" />
+<SubTexture name="shart0001" x="2015" y="2230" width="503" height="671" frameX="-600" frameY="-213" frameWidth="1642" frameHeight="920" />
+<SubTexture name="shart0002" x="2985" y="0" width="516" height="663" frameX="-594" frameY="-221" frameWidth="1642" frameHeight="920" />
+<SubTexture name="part0000" x="502" y="2230" width="516" height="682" frameX="-626" frameY="-203" frameWidth="1642" frameHeight="920" />
+<SubTexture name="part0001" x="2488" y="0" width="497" height="684" frameX="-619" frameY="-201" frameWidth="1642" frameHeight="920" />
+<SubTexture name="part0002" x="0" y="2230" width="502" height="683" frameX="-623" frameY="-202" frameWidth="1642" frameHeight="920" />
+</TextureAtlas>
